@@ -4,17 +4,32 @@ This repository holds a complete SN82 forecast miner as it ran on the old GPU ma
 the forecast agent, the commit/reveal and backing-report automation, all research scripts and results,
 the cached chain data, and the miner state (commit journals and salts).
 
-**No keys are in this repository, and none may ever be added.** Step 4 explains how to move the hotkey
-to the new machine directly. Keep this repository **private**: `miner/state` holds the salts of
-committed rounds that are not yet revealed, and the strategy is your competitive edge.
+**This repository is public. No seed phrases, keyfiles or passwords are in it, and none may ever be added:**
+anyone who reads a seed phrase here can empty the wallet. Step 4.3 explains how to move the hotkey to the
+new machine directly.
 
 | | |
 |---|---|
 | Subnet | 82 (NOAH), Finney mainnet |
-| Miner hotkey (UID 69) | `5GHcHm8j9vrffx3EM1e1GzgDuiGVSNZUsZYjyS9oorBVtrVj`, wallet `sn22`, hotkey name `sn82` |
-| Owner coldkey | `5CAXJT4tK7rWBknt4QEddsduYqEABQZZxu2uDPJhEQsefzKx` (not needed for mining, keep it offline) |
 | NOAH software | `https://github.com/Vora-Inc/NOAH`, pinned at commit `2857483` |
 | Live forecast model | `late19_tail_mc` (deployed 2026-12-14, first live commit round 2026-12-14) |
+
+## 0. Keys used in SN82 (addresses only)
+
+Checked on chain 2026-12-15. Both keys live in the local wallet `sn22` (`~/.bittensor/wallets/sn22`).
+
+| Role | Wallet / name | Address (public) | SN82 | Secret (never in this repo) | Needed on the miner machine? |
+|---|---|---|---|---|---|
+| **Coldkey** (owner: funds, stake, registration) | `sn22` | `5CAXJT4tK7rWBknt4QEddsduYqEABQZZxu2uDPJhEQsefzKx` | owns UID 69 | its 24-word phrase, kept by you offline | **No.** Only `coldkeypub.txt` (the public address file) |
+| **Hotkey** (miner: signs commits, reveals, reports) | `sn22` / `sn82` | `5GHcHm8j9vrffx3EM1e1GzgDuiGVSNZUsZYjyS9oorBVtrVj` | **UID 69** | keyfile `~/.bittensor/wallets/sn22/hotkeys/sn82` (holds its phrase) | **Yes** |
+
+Other keys, **not used in SN82**:
+- Hotkeys `sn22/miner1` (`5FKpQxhHLRNN7QKiFggoTqsYnCWMwAuVLDN24tkUc5mMPExV`) and `sn22/miner2`
+  (`5FviVWqJPtCEkaWtvMqUkVdu8G9LhiptZesWMhHUuSv4Zsw7`) are owned by the same coldkey but are not registered on SN82 (or SN22).
+- Addresses in `miner/noah-deposit.ini` that are **not yours**: `ark_coldkey` `5EL1nNebm9e3iKBz3G8vELKYqYVWN4iyda8a79esydKBsba3`
+  (subnet deposit destination) and `designated_validator_hotkey` `5DLQGc9DoabXWGp4s4vktHyGEA3itg8twResPfDZ4qw8RZJV`.
+  `5Hn6PHyjx2rLY3EXCP1xK7XHUquRo17fyuyM1HuZrAWb8y3G` (SN82 UID 0, owned by `5GGrRdUa…`) is where a delegation sat until it was
+  unstaked on 2026-12-14. No SN82 alpha is staked from your coldkey now.
 
 ---
 
@@ -84,6 +99,58 @@ constant group haircuts, committing even later. The 2026-12-14 staged search fou
 
 Remaining error (row analysis): burn changes 29%, price moves >15% 23%, young subnets 8%, quiet rows 41%.
 
+### 2.1 Exact specification of the live model
+
+The code is the specification: `src/agent.py` `forecast()` (around lines 66-145) and `src/models3.py` `make_late_tail()`.
+Running the same code on the same chain data gives exactly the same forecast (see 2.2).
+
+1. **Round.** Download and verify the signed round for the date; S = its `block_number`; T = S + 50,400; `eligible` = the scored set.
+2. **Late state.** k = the largest step in 19..7 (`LATE_STEPS`..`MIN_LATE_STEPS`) with stored chain state at S + 360·k (19 → S+6840, ~72 min before
+   the window closes). The late model is used only if the chain rules did not change between S and S+360k (`check_same`)
+   and the guard (`production.best()`) still trusts the low-burn setting.
+3. **Candidates, in order** (the first valid one is committed; all are logged in `out/shadow/<date>.late.json`):
+   `late{k}_tail_mc` = `make_late_tail(chain, k, roll_w=0.1, age_drift=0.0, full_burn=1.0, young_sd=0.5, young_age=30.0, paths=300)`,
+   then `late{k}_tail` (same without the price paths), then `late{k}_low7_roll` (`models2.make_late`), then the early models.
+4. **Inside `make_late_tail`, at block S2 = S + 360k:**
+   - emitting subnets from the snapshot; spot price per subnet; age = days since `FirstEmissionBlockNumber`.
+   - burn per subnet = `burn_feats(...)["low"]` = min(latest burn, its own 7-day low).
+   - subnets at ≥ 99% burn now and at their low, with origin share < 100 ppm: burn = 1 − p_off, where p_off is the walk-forward
+     rate at which such subnets switched off over the last 45 days (`learn_tail`), separately for age < 14 days and older.
+   - price drift is off (`age_drift = 0`).
+   - steps = (T − S2) / 360. If any subnet is younger than 30 days: 300 paths, RNG seed = S mod 1,000,003,
+     z ~ N(0, 1) × 0.5 × √(steps / HORIZON_STEPS) for young subnets (0 for the rest); price = spot × e^z;
+     `sim.project(...)` runs the chain's emission rule (moving-price recursion, rank-48 gate) to T on every path;
+     forecast ppm = per-subnet median over the paths. With no young subnets: one path at spot price.
+   - convert to integer ppm on the eligible set (`sim.to_prediction`).
+   - blend with the roll baseline in log space: p = exp(0.9·ln(p+100) + 0.1·ln(roll+100)) − 100, rounded, ≥ 0.
+5. **Validity.** The prediction must cover exactly the eligible subnets with integers in 0..1,000,000, or the next candidate is used.
+6. **Commit.** `miner/miner_run.py commit` builds the forecast input and commits through NOAH's own forecast lane
+   (`noah.reports.forecast_miner.advance_forecast`) after the late file exists (or from S+7020 with the early file).
+
+Early forecast (00:20 UTC, fallback): `production.best()`: simulator with burn = min(latest, 7-day low), 90/10 roll blend,
+guarded by the plain-burn setting (dropped if > 5% worse on 3-day outcomes over the last 6 days), with the
+simulator × per-group drift ensemble as its fallback.
+
+### 2.2 Reproducibility check (done 2026-12-15 on a fresh install from this repository)
+
+- `./setup.sh` in an empty folder (different paths) → `./check.sh` passed.
+- Early forecast for 2026-12-15 (`agent.py forecast --date 2026-12-15`): **byte-identical** to the live machine's file.
+- Late forecast for 2026-12-14, rebuilt as at the live head 9,723,736: model `late19_tail_mc`, 137 subnets,
+  **identical to the forecast committed on chain that night** (maximum difference 0 ppm).
+
+To repeat the late check yourself (writes only to /tmp, sends nothing):
+```bash
+.venv/bin/python - <<'PY'
+import sys, os, json, asyncio
+sys.path.insert(0, "src"); import agent
+agent.PRED_DIR = "/tmp/dry"; agent.SHADOW_DIR = "/tmp/dry/shadow"
+async def head(): return 9723736
+agent.collect.finalized_head = head
+agent.forecast("2026-12-14", late=True)
+print(json.load(open("/tmp/dry/2026-12-14.json")) == json.load(open("out/predictions/2026-12-14.json")))
+PY
+```
+
 ## 3. New machine requirements
 
 - Linux (uses `flock`, `timeout`, `ionice`, `setsid`, cron). No GPU. 2 CPU cores, 4 GB RAM, 5 GB disk.
@@ -120,7 +187,7 @@ Check on the new machine that `miner/state/forecast-journals` contains every com
 
 ```bash
 mkdir -p ~/sn82 && cd ~/sn82
-git clone https://github.com/<you>/sn82-forecast.git     # private: use a token or SSH key
+git clone https://github.com/talentdev827854/sn82-forecast.git
 cd sn82-forecast
 ```
 
@@ -264,7 +331,7 @@ All steps run at `nice 19` with time limits, CPU only.
 
 ## 9. Security
 
-- Keys never go into git, chat, notes or cloud storage. `.gitignore` blocks `key.txt` and `*.mnemonic`, but do not rely on it.
+- This repository is public. Keys never go into git, chat, notes or cloud storage. `.gitignore` blocks `key.txt` and `*.mnemonic`, but do not rely on it.
 - The miner machine holds only the hotkey (unencrypted keyfile, mode 600). Anyone with that file can sign as UID 69 but cannot move funds.
 - The coldkey (funds, stake) stays offline. Use it only from a trusted machine when you need to move funds.
 - If a token or key was ever pasted somewhere public, rotate it.
