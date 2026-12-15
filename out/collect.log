@@ -1,0 +1,9 @@
+head 9666521; grid 9234621..9666521 step 120; have 212; todo 3388
+[w1] block 9640581 failed: RuntimeError("state_queryStorageAt: {'code': -32004, 'message': 'Historical work rate limit exceeded', 'data': {'budget': 'historical_references', 'policy': 'historical_work', 'reason': 'budget_exhausted'}}")
+00:15:36 done 11 failed 1 left 3374 (11/min)
+[w0] block 9635901 failed: RuntimeError("state_queryStorageAt: {'code': -32004, 'message': 'Historical work rate limit exceeded', 'data': {'budget': 'historical_references', 'policy': 'historical_work', 'reason': 'budget_exhausted'}}")
+[w0] block 9634101 failed: RuntimeError("state_queryStorageAt: {'code': -32004, 'message': 'Historical work rate limit exceeded', 'data': {'budget': 'historical_references', 'policy': 'historical_work', 'reason': 'budget_exhausted'}}")
+00:16:36 done 23 failed 3 left 3360 (11/min)
+[w1] block 9629061 failed: RuntimeError("state_queryStorageAt: {'code': -32004, 'message': 'Historical work rate limit exceeded', 'data': {'budget': 'historical_references', 'policy': 'historical_work', 'reason': 'budget_exhausted'}}")
+00:17:36 done 34 failed 4 left 3348 (11/min)
+00:18:36 done 44 failed 4 left 3338 (11/min)

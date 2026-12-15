@@ -1,0 +1,32 @@
+{
+  "commitment_envelope_hex": "6e6f61682d7270742d63315200830016445090e45ae48757438f1d5de18d665d8ad7470428a7c9affc83e58eba22592b39b904eb8e1875fdbc116b8188d743855fdeec660fde3eef64f8e928448990",
+  "commitment_sha256": "2b39b904eb8e1875fdbc116b8188d743855fdeec660fde3eef64f8e928448990",
+  "context_round": {
+    "ark_coldkey": "64257dfaf373a54793ed9f72be4df3e74044322c653fad72448252c5f5f52ec9",
+    "ark_validator_hotkey": "3834f4b40a94db99f4253d51aa453b5989315cbb6ac68fbb8ce2ace7461e481d",
+    "block_hash": "46398a4d53db1112362e9e6481ce83184adf26ade14cd41e193a2047a8e542c3",
+    "block_number": 9716891,
+    "block_timestamp_ms": 1797207000000,
+    "calculation_version": "76f629a3933967170229a732c4b02740be22e5eb",
+    "commit_close_ms": 1797214560000,
+    "commit_open_ms": 1797207360000,
+    "commitment_format": "context-v1",
+    "eligibility_policy_version": "registered-at-b-accurate-report-v1",
+    "genesis_hash": "2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03",
+    "mining_netuid": 82,
+    "release_prefix": "75ca7a224a56941354ae0f73bc7594ae",
+    "reported_netuid": 131,
+    "reveal_close_ms": 1797221760000,
+    "reveal_open_ms": 1797214560000,
+    "round_date": "2026-12-14",
+    "schema": "noah.backing.round.v1",
+    "scoring_release": "471767a5c8e062e05f266ef51cf4f957dfeeef78"
+  },
+  "endpoint_label": "wss://archive.chain.opentensor.ai:443",
+  "mining_netuid": 82,
+  "mining_netuid_authenticated_by_commitment": true,
+  "mining_netuid_note": "Both subnet IDs are committed.",
+  "ready": true,
+  "reveal_preimage_hex": "6e6f61682d7270742d76312f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03bac861f5c2aab55b1be260bd636b2ca07a5a742496ecfb324bc1f14b094b0a2c046ff08166778c58b888e588d48bdaaf6c6947cb9298ea02be6556d1a4a2bd5a830052005e2935019b44940046398a4d53db1112362e9e6481ce83184adf26ade14cd41e193a2047a8e542c3cbe10900807f342f6e010000400e9e0a1f03000075ca7a224a56941354ae0f73bc7594aeb6f10b77f9fcc7bcf475735c073b588a",
+  "schema": "noah-report-prepare/2"
+}

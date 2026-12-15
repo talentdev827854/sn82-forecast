@@ -1,0 +1,12 @@
+{
+  "action": "preflight",
+  "endpoint": "wss://archive.chain.opentensor.ai:443",
+  "genesis_ok": true,
+  "roster_block": {
+    "block_hash": "5a076916e35ff4c3d88fcbc0ae4a48cf3d2c28f674117a5eca0223da34644fd6",
+    "state": "readable"
+  },
+  "runtime": "supported",
+  "sent": false,
+  "signed": false
+}

@@ -1,0 +1,32 @@
+{
+  "commitment_envelope_hex": "6e6f61682d7270742d633152004e005c02b3ec7cf8dec99913c9c34479761f61c5abbc58decc67992a22be53e089ac8deb94c4536c2aba9e5c603bd46ccc4bb6dea4ed04a493566d86420d444dd4c5",
+  "commitment_sha256": "8deb94c4536c2aba9e5c603bd46ccc4bb6dea4ed04a493566d86420d444dd4c5",
+  "context_round": {
+    "ark_coldkey": "64257dfaf373a54793ed9f72be4df3e74044322c653fad72448252c5f5f52ec9",
+    "ark_validator_hotkey": "3834f4b40a94db99f4253d51aa453b5989315cbb6ac68fbb8ce2ace7461e481d",
+    "block_hash": "468ea5c8fdb15c0524365782f7367ba65ed5b4cf85e4d590e52f88fd15056755",
+    "block_number": 9673699,
+    "block_timestamp_ms": 1796688600000,
+    "calculation_version": "76f629a3933967170229a732c4b02740be22e5eb",
+    "commit_close_ms": 1796696160000,
+    "commit_open_ms": 1796688960000,
+    "commitment_format": "context-v1",
+    "eligibility_policy_version": "registered-at-b-accurate-report-v1",
+    "genesis_hash": "2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03",
+    "mining_netuid": 82,
+    "release_prefix": "e6b17171c1b5b061e39e1cab7ba4ca7a",
+    "reported_netuid": 78,
+    "reveal_close_ms": 1796703360000,
+    "reveal_open_ms": 1796696160000,
+    "round_date": "2026-12-08",
+    "schema": "noah.backing.round.v1",
+    "scoring_release": "471767a5c8e062e05f266ef51cf4f957dfeeef78"
+  },
+  "endpoint_label": "wss://archive.chain.opentensor.ai:443",
+  "mining_netuid": 82,
+  "mining_netuid_authenticated_by_commitment": true,
+  "mining_netuid_note": "Both subnet IDs are committed.",
+  "ready": true,
+  "reveal_preimage_hex": "6e6f61682d7270742d76312f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03bac861f5c2aab55b1be260bd636b2ca07a5a742496ecfb324bc1f14b094b0a2c046ff08166778c58b888e588d48bdaaf6c6947cb9298ea02be6556d1a4a2bd5a4e00520058293501e39b9300468ea5c8fdb15c0524365782f7367ba65ed5b4cf85e4d590e52f88fd15056755c5560c0040e6933ce000000040c1204de9010000e6b17171c1b5b061e39e1cab7ba4ca7a6e8aae9d008598f50b4b05c25662153c",
+  "schema": "noah-report-prepare/2"
+}

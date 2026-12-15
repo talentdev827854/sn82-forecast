@@ -1,0 +1,23 @@
+{
+  "extrinsic_hash": "0x8f12867c576dcb2828559c31b5ea61de5b9b245931b5dc88c89deea377c74908",
+  "locator": {
+    "block_hash": "0x90001397d64433414647d8081c9f18427d3107769fbc75627408e1666d5a5c24",
+    "block_number": 9716927,
+    "block_timestamp_ms": 1797207432000,
+    "extrinsic_hash": "0x8f12867c576dcb2828559c31b5ea61de5b9b245931b5dc88c89deea377c74908",
+    "extrinsic_index": 8,
+    "finality": {
+      "canonical_hash": "0x90001397d64433414647d8081c9f18427d3107769fbc75627408e1666d5a5c24",
+      "finalized_head": "0x90001397d64433414647d8081c9f18427d3107769fbc75627408e1666d5a5c24",
+      "finalized_head_number": 9716927,
+      "inclusion_hash": "0x90001397d64433414647d8081c9f18427d3107769fbc75627408e1666d5a5c24",
+      "inclusion_number": 9716927,
+      "matches": true
+    },
+    "success": true,
+    "target_netuid": 82
+  },
+  "payload_sha256": "b57ab24258e4f259645e59d7210db88b0b50606ea8eda856a14be546709c17d7",
+  "phase": "reveal",
+  "state": "finalized"
+}

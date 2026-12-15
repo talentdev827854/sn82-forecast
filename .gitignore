@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/chain.sqlite
+ref/
+*.lock
+out/heartbeat
+key.txt
+*.mnemonic

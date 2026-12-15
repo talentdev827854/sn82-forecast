@@ -1,0 +1,54 @@
+#!/bin/bash
+# Daily loop: after 00:20 UTC top up chain data, build the day's forecast, score resolved rounds.
+# Lowest CPU/disk priority; CPU only. Start: setsid nohup ./daily.sh >/dev/null 2>&1 &
+cd /home/user/Documents/sn82-forecast
+PY="nice -n 19 ionice -c3 .venv/bin/python"
+MPY="nice -n 19 /home/user/Documents/NOAH/.venv-reports/bin/python"
+NM="nice -n 19 /home/user/Documents/NOAH/.venv-reports/bin/noah-miner"
+# Weekly backing reports: snapshot 00:10 UTC, commit 00:16-02:16, reveal 02:16-04:16.
+# Each tick sends at most one transaction; repeat while a tick sent something.
+backing() {
+  local i out act
+  for i in 1 2 3 4; do
+    out=$($NM --config miner/noah-deposit.ini report assignments --yes --allow-mainnet-report </dev/null 2>&1)
+    act=$(printf '%s' "$out" | grep -m1 -o '"action": "[a-z_]*"' | cut -d'"' -f4)
+    echo "$(date -u +%FT%T) action=${act:-error} $(printf '%s' "$out" | tr -s ' \n' ' ' | cut -c1-1500)" >> out/backing.log
+    case "$act" in
+      complete|partial|expired|not_assigned) touch "miner/state/done/$day.backing"; return;;
+      commit|reveal|reconciled) ;;
+      *) return;;
+    esac
+  done
+}
+while true; do
+  day=$(date -u +%F)
+  hm=$(date -u +%H%M)
+  if [ ! -f "miner/state/done/$day.backing" ] && [ "$hm" -ge 0011 ] && [ "$hm" -lt 0430 ]; then
+    backing
+  fi
+  if [ ! -f "out/predictions/$day.json" ] && [ "$(date -u +%H%M)" -ge 0020 ]; then
+    $PY src/agent.py topup --days 2 >> out/daily.log 2>&1
+    $PY src/agent.py forecast --date "$day" >> out/daily.log 2>&1 || echo "$(date -u +%FT%T) forecast for $day not ready, will retry" >> out/daily.log
+    $PY src/agent.py score >> out/daily.log 2>&1
+    $PY src/oos_daily.py 2>&1 | grep "^oos" >> out/daily.log
+  fi
+  if [ -f "out/predictions/$day.json" ] && [ ! -f "out/predictions/$day.late" ] && [ "$(date -u +%H%M)" -ge 2230 ]; then
+    $PY src/agent.py forecast --date "$day" --late >> out/daily.log 2>&1 || echo "$(date -u +%FT%T) late forecast for $day not written yet" >> out/daily.log
+  fi
+  # --- miner: reveal rounds whose window is open (once a day), commit after the late forecast ---
+  if [ -d miner/state/done ] && [ ! -f "miner/state/done/$day.reveal" ] && [ "$(date -u +%H%M)" -ge 0040 ]; then
+    $MPY miner/miner_run.py reveal >> out/miner.log 2>&1 && touch "miner/state/done/$day.reveal"
+  fi
+  if [ -f "out/predictions/$day.json" ] && [ ! -f "miner/state/done/$day.commit" ] && [ "$(date -u +%H%M)" -ge 2230 ]; then
+    $MPY miner/miner_run.py commit --date "$day" >> out/miner.log 2>&1
+  fi
+  # all-miner forecast leaderboard from public chain data, once a day after the backing window
+  if [ ! -f "miner/state/done/$day.board" ] && [ "$(date -u +%H%M)" -ge 0435 ]; then
+    $PY src/leaderboard.py 2>&1 | grep -v "Warn\|lows =" >> out/leaderboard.log; touch "miner/state/done/$day.board"
+  fi
+  yday=$(date -u -d "yesterday" +%F)
+  if [ "$(date -u +%H%M)" -lt 0008 ] && [ -f "out/predictions/$yday.json" ] && [ ! -f "miner/state/done/$yday.commit" ]; then
+    $MPY miner/miner_run.py commit --date "$yday" --force-early >> out/miner.log 2>&1
+  fi
+  sleep 300
+done

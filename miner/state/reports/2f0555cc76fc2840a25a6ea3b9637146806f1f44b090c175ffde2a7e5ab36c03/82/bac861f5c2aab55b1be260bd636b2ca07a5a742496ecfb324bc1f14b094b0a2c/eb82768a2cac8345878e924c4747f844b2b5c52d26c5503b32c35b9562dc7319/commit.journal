@@ -1,0 +1,24 @@
+{
+  "extrinsic_hash": "0xb9f993ffea628abed0f4954d9bb0c845e5d17516d66419c4cf9284cad05683ac",
+  "locator": {
+    "block_hash": "0xa7822f7a572c75b27ae5998b81fcdc05b4e9e838ca0b6a3939c94c6a4cc6796c",
+    "block_number": 9710135,
+    "block_timestamp_ms": 1797125880000,
+    "extrinsic_hash": "0xb9f993ffea628abed0f4954d9bb0c845e5d17516d66419c4cf9284cad05683ac",
+    "extrinsic_index": 6,
+    "finality": {
+      "canonical_hash": "0xa7822f7a572c75b27ae5998b81fcdc05b4e9e838ca0b6a3939c94c6a4cc6796c",
+      "finalized_head": "0xa7822f7a572c75b27ae5998b81fcdc05b4e9e838ca0b6a3939c94c6a4cc6796c",
+      "finalized_head_number": 9710135,
+      "inclusion_hash": "0xa7822f7a572c75b27ae5998b81fcdc05b4e9e838ca0b6a3939c94c6a4cc6796c",
+      "inclusion_number": 9710135,
+      "matches": true
+    },
+    "success": true,
+    "target_netuid": 82
+  },
+  "payload_sha256": "dadbae712e88738d50a4d8fd753b90d9de51b48e8f98bed433d655c7e950c456",
+  "phase": "commit",
+  "state": "finalized",
+  "target_netuid": 82
+}

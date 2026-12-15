@@ -1,0 +1,384 @@
+2026-12-07 04:45:20 {"action": "waiting", "sent": false, "phase": null, "commit": "finalized", "reveal": "not_submitted", "reason": "reveal_not_open", "steps": [{"action": "waiting", "sent": false}], "missed_reveals": 0}
+2026-12-08 00:40:07 {"action": "waiting", "sent": false, "phase": null, "commit": "finalized", "reveal": "not_submitted", "reason": "reveal_not_open", "steps": [{"action": "waiting", "sent": false}], "missed_reveals": 0}
+2026-12-08 22:35:13 waiting for the late forecast (head 9680422, late state at 9680539, fallback at 9680719)
+2026-12-08 22:39:51 waiting for the late forecast (head 9680446, late state at 9680539, fallback at 9680719)
+2026-12-08 22:43:54 waiting for the late forecast (head 9680465, late state at 9680539, fallback at 9680719)
+2026-12-08 22:47:56 waiting for the late forecast (head 9680486, late state at 9680539, fallback at 9680719)
+2026-12-08 22:51:59 waiting for the late forecast (head 9680506, late state at 9680539, fallback at 9680719)
+2026-12-08 22:56:02 waiting for the late forecast (head 9680526, late state at 9680539, fallback at 9680719)
+2026-12-08 23:00:12 waiting for the late forecast (head 9680547, late state at 9680539, fallback at 9680719)
+2026-12-08 23:04:17 waiting for the late forecast (head 9680568, late state at 9680539, fallback at 9680719)
+2026-12-08 23:08:22 waiting for the late forecast (head 9680588, late state at 9680539, fallback at 9680719)
+2026-12-08 23:12:27 waiting for the late forecast (head 9680608, late state at 9680539, fallback at 9680719)
+2026-12-08 23:17:23 waiting for the late forecast (head 9680633, late state at 9680539, fallback at 9680719)
+2026-12-08 23:21:29 waiting for the late forecast (head 9680654, late state at 9680539, fallback at 9680719)
+2026-12-08 23:25:35 waiting for the late forecast (head 9680674, late state at 9680539, fallback at 9680719)
+2026-12-08 23:29:42 waiting for the late forecast (head 9680695, late state at 9680539, fallback at 9680719)
+2026-12-08 23:33:47 waiting for the late forecast (head 9680715, late state at 9680539, fallback at 9680719)
+2026-12-08 23:37:52 input 2026-12-08.json: early forecast
+2026-12-08 23:37:54 attempt 1 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:38:41 attempt 2 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:39:29 attempt 3 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:40:16 attempt 4 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:41:03 attempt 5 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:41:50 attempt 6 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:42:40 attempt 7 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:43:27 attempt 8 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:43:27 ERROR Traceback (most recent call last):
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 161, in <module>
+    sys.exit(commit(a.date, a.force_early) if a.cmd == "commit" else reveal() if a.cmd == "reveal" else status() or 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in commit
+    result = with_endpoints(config, lambda c: advance(c, path))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 37, in with_endpoints
+    try: return fn(c)
+                ^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in <lambda>
+    result = with_endpoints(config, lambda c: advance(c, path))
+                                              ^^^^^^^^^^^^^^^^
+noah.reports.backing.commitment_quota.QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+
+2026-12-08 23:47:31 input 2026-12-08.json: existing
+2026-12-08 23:47:34 attempt 1 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:48:21 attempt 2 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:49:12 attempt 3 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:49:59 attempt 4 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:50:46 attempt 5 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:51:33 attempt 6 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:52:20 attempt 7 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:53:07 attempt 8 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:53:07 ERROR Traceback (most recent call last):
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 161, in <module>
+    sys.exit(commit(a.date, a.force_early) if a.cmd == "commit" else reveal() if a.cmd == "reveal" else status() or 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in commit
+    result = with_endpoints(config, lambda c: advance(c, path))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 37, in with_endpoints
+    try: return fn(c)
+                ^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in <lambda>
+    result = with_endpoints(config, lambda c: advance(c, path))
+                                              ^^^^^^^^^^^^^^^^
+noah.reports.backing.commitment_quota.QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+
+2026-12-08 23:57:11 input 2026-12-08.json: existing
+2026-12-08 23:57:17 attempt 1 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:58:04 attempt 2 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:58:55 attempt 3 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-08 23:59:42 attempt 4 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 00:00:30 attempt 5 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 00:01:17 attempt 6 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 00:02:08 attempt 7 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 00:02:55 attempt 8 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 00:02:55 ERROR Traceback (most recent call last):
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 161, in <module>
+    sys.exit(commit(a.date, a.force_early) if a.cmd == "commit" else reveal() if a.cmd == "reveal" else status() or 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in commit
+    result = with_endpoints(config, lambda c: advance(c, path))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 37, in with_endpoints
+    try: return fn(c)
+                ^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in <lambda>
+    result = with_endpoints(config, lambda c: advance(c, path))
+                                              ^^^^^^^^^^^^^^^^
+noah.reports.backing.commitment_quota.QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+
+2026-12-09 00:06:55 input 2026-12-08.json: existing
+2026-12-09 00:06:57 attempt 1 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 00:07:44 attempt 2 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 00:09:09 attempt 3 on archive.chain.opentensor.ai:443 failed: ReportRpcTimeout: report SDK request deadline exceeded
+2026-12-09 00:10:18 attempt 4 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 00:11:05 {"action": "expired", "sent": false, "phase": null, "commit": "not_submitted", "reveal": "not_submitted", "reason": "commit_window_closed", "round_id": "b6dba88715719d3e1afb6e156c0d5f4393f63545812b2c86b99aa612553b9957", "steps": [{"action": "expired", "sent": false}], "missed_reveals": 0, "locator": null}
+2026-12-09 00:15:20 no reveal due today
+2026-12-09 22:33:26 waiting for the late forecast (head 9687613, late state at 9687739, fallback at 9687919)
+2026-12-09 22:37:29 waiting for the late forecast (head 9687634, late state at 9687739, fallback at 9687919)
+2026-12-09 22:41:32 waiting for the late forecast (head 9687654, late state at 9687739, fallback at 9687919)
+2026-12-09 22:45:35 waiting for the late forecast (head 9687674, late state at 9687739, fallback at 9687919)
+2026-12-09 22:49:37 waiting for the late forecast (head 9687694, late state at 9687739, fallback at 9687919)
+2026-12-09 22:53:40 waiting for the late forecast (head 9687715, late state at 9687739, fallback at 9687919)
+2026-12-09 22:57:44 waiting for the late forecast (head 9687735, late state at 9687739, fallback at 9687919)
+2026-12-09 23:01:54 input 2026-12-09.json: late forecast
+2026-12-09 23:01:56 attempt 1 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:02:43 attempt 2 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:03:30 attempt 3 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:04:17 attempt 4 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:05:05 attempt 5 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:05:52 attempt 6 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:06:39 attempt 7 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:07:26 attempt 8 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:07:26 ERROR Traceback (most recent call last):
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 161, in <module>
+    sys.exit(commit(a.date, a.force_early) if a.cmd == "commit" else reveal() if a.cmd == "reveal" else status() or 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in commit
+    result = with_endpoints(config, lambda c: advance(c, path))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 37, in with_endpoints
+    try: return fn(c)
+                ^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in <lambda>
+    result = with_endpoints(config, lambda c: advance(c, path))
+                                              ^^^^^^^^^^^^^^^^
+noah.reports.backing.commitment_quota.QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+
+2026-12-09 23:11:26 input 2026-12-09.json: existing
+2026-12-09 23:11:29 attempt 1 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:12:16 attempt 2 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:13:03 attempt 3 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:13:50 attempt 4 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:14:38 attempt 5 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:15:25 attempt 6 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:16:17 attempt 7 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:17:04 attempt 8 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:17:04 ERROR Traceback (most recent call last):
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 161, in <module>
+    sys.exit(commit(a.date, a.force_early) if a.cmd == "commit" else reveal() if a.cmd == "reveal" else status() or 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in commit
+    result = with_endpoints(config, lambda c: advance(c, path))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 37, in with_endpoints
+    try: return fn(c)
+                ^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in <lambda>
+    result = with_endpoints(config, lambda c: advance(c, path))
+                                              ^^^^^^^^^^^^^^^^
+noah.reports.backing.commitment_quota.QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+
+2026-12-09 23:21:05 input 2026-12-09.json: existing
+2026-12-09 23:21:07 attempt 1 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:21:54 attempt 2 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:22:41 attempt 3 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:23:28 attempt 4 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:24:15 attempt 5 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:25:02 attempt 6 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:25:49 attempt 7 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:26:36 attempt 8 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:26:36 ERROR Traceback (most recent call last):
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 161, in <module>
+    sys.exit(commit(a.date, a.force_early) if a.cmd == "commit" else reveal() if a.cmd == "reveal" else status() or 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in commit
+    result = with_endpoints(config, lambda c: advance(c, path))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 37, in with_endpoints
+    try: return fn(c)
+                ^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in <lambda>
+    result = with_endpoints(config, lambda c: advance(c, path))
+                                              ^^^^^^^^^^^^^^^^
+noah.reports.backing.commitment_quota.QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+
+2026-12-09 23:30:37 input 2026-12-09.json: existing
+2026-12-09 23:30:39 attempt 1 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:31:26 attempt 2 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:32:13 attempt 3 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:33:00 attempt 4 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:33:47 attempt 5 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:34:34 attempt 6 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:35:22 attempt 7 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:36:08 attempt 8 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:36:08 ERROR Traceback (most recent call last):
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 161, in <module>
+    sys.exit(commit(a.date, a.force_early) if a.cmd == "commit" else reveal() if a.cmd == "reveal" else status() or 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in commit
+    result = with_endpoints(config, lambda c: advance(c, path))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 37, in with_endpoints
+    try: return fn(c)
+                ^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in <lambda>
+    result = with_endpoints(config, lambda c: advance(c, path))
+                                              ^^^^^^^^^^^^^^^^
+noah.reports.backing.commitment_quota.QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+
+2026-12-09 23:40:09 input 2026-12-09.json: existing
+2026-12-09 23:40:11 attempt 1 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:40:58 attempt 2 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:41:45 attempt 3 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:42:32 attempt 4 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:43:20 attempt 5 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:44:07 attempt 6 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:44:54 attempt 7 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:45:41 attempt 8 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:45:41 ERROR Traceback (most recent call last):
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 161, in <module>
+    sys.exit(commit(a.date, a.force_early) if a.cmd == "commit" else reveal() if a.cmd == "reveal" else status() or 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in commit
+    result = with_endpoints(config, lambda c: advance(c, path))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 37, in with_endpoints
+    try: return fn(c)
+                ^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in <lambda>
+    result = with_endpoints(config, lambda c: advance(c, path))
+                                              ^^^^^^^^^^^^^^^^
+noah.reports.backing.commitment_quota.QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+
+2026-12-09 23:49:42 input 2026-12-09.json: existing
+2026-12-09 23:49:44 attempt 1 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:50:31 attempt 2 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:51:18 attempt 3 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:52:05 attempt 4 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:52:52 attempt 5 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:53:39 attempt 6 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:54:26 attempt 7 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:55:13 attempt 8 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-09 23:55:13 ERROR Traceback (most recent call last):
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 161, in <module>
+    sys.exit(commit(a.date, a.force_early) if a.cmd == "commit" else reveal() if a.cmd == "reveal" else status() or 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in commit
+    result = with_endpoints(config, lambda c: advance(c, path))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 37, in with_endpoints
+    try: return fn(c)
+                ^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in <lambda>
+    result = with_endpoints(config, lambda c: advance(c, path))
+                                              ^^^^^^^^^^^^^^^^
+noah.reports.backing.commitment_quota.QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+
+2026-12-09 23:59:14 input 2026-12-09.json: existing
+2026-12-09 23:59:16 attempt 1 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-10 00:00:03 attempt 2 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-10 00:00:50 attempt 3 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-10 00:01:37 attempt 4 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-10 00:02:25 attempt 5 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-10 00:03:12 attempt 6 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-10 00:03:59 attempt 7 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-10 00:04:46 attempt 8 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-10 00:04:46 ERROR Traceback (most recent call last):
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 161, in <module>
+    sys.exit(commit(a.date, a.force_early) if a.cmd == "commit" else reveal() if a.cmd == "reveal" else status() or 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in commit
+    result = with_endpoints(config, lambda c: advance(c, path))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 37, in with_endpoints
+    try: return fn(c)
+                ^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in <lambda>
+    result = with_endpoints(config, lambda c: advance(c, path))
+                                              ^^^^^^^^^^^^^^^^
+noah.reports.backing.commitment_quota.QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+
+2026-12-10 00:04:46 input 2026-12-08.json: existing
+2026-12-10 00:04:48 {"action": "expired", "sent": false, "phase": null, "commit": "not_submitted", "reveal": "not_submitted", "reason": "commit_window_closed", "round_id": "b6dba88715719d3e1afb6e156c0d5f4393f63545812b2c86b99aa612553b9957", "steps": [{"action": "expired", "sent": false}], "missed_reveals": 0, "locator": null}
+2026-12-10 00:17:18 no reveal due today
+2026-12-10 22:30:56 waiting for the late forecast (head 9694576, late state at 9694939, fallback at 9695119)
+2026-12-10 22:35:16 waiting for the late forecast (head 9694607, late state at 9694939, fallback at 9695119)
+2026-12-10 22:39:20 waiting for the late forecast (head 9694617, late state at 9694939, fallback at 9695119)
+2026-12-10 22:43:22 waiting for the late forecast (head 9694622, late state at 9694939, fallback at 9695119)
+2026-12-10 22:47:25 waiting for the late forecast (head 9694635, late state at 9694939, fallback at 9695119)
+2026-12-10 22:51:30 waiting for the late forecast (head 9694646, late state at 9694939, fallback at 9695119)
+2026-12-10 22:55:33 waiting for the late forecast (head 9694718, late state at 9694939, fallback at 9695119)
+2026-12-10 22:59:35 waiting for the late forecast (head 9694821, late state at 9694939, fallback at 9695119)
+2026-12-10 23:03:43 waiting for the late forecast (head 9694894, late state at 9694939, fallback at 9695119)
+2026-12-10 23:07:51 waiting for the late forecast (head 9694914, late state at 9694939, fallback at 9695119)
+2026-12-10 23:11:53 waiting for the late forecast (head 9694933, late state at 9694939, fallback at 9695119)
+2026-12-10 23:16:14 waiting for the late forecast (head 9694939, late state at 9694939, fallback at 9695119)
+2026-12-10 23:20:21 waiting for the late forecast (head 9694942, late state at 9694939, fallback at 9695119)
+2026-12-10 23:24:56 attempt 1 on archive.chain.opentensor.ai:443 failed: ReportRpcTimeout: report SDK request deadline exceeded
+2026-12-10 23:25:43 waiting for the late forecast (head 9695075, late state at 9694939, fallback at 9695119)
+2026-12-10 23:29:50 waiting for the late forecast (head 9694949, late state at 9694939, fallback at 9695119)
+2026-12-10 23:33:56 waiting for the late forecast (head 9694952, late state at 9694939, fallback at 9695119)
+2026-12-10 23:38:03 waiting for the late forecast (head 9694955, late state at 9694939, fallback at 9695119)
+2026-12-10 23:42:14 waiting for the late forecast (head 9694959, late state at 9694939, fallback at 9695119)
+2026-12-10 23:46:25 waiting for the late forecast (head 9694962, late state at 9694939, fallback at 9695119)
+2026-12-10 23:51:00 attempt 1 on archive.chain.opentensor.ai:443 failed: ReportRpcTimeout: report SDK request deadline exceeded
+2026-12-10 23:51:47 input 2026-12-10.json: early forecast
+2026-12-10 23:51:53 attempt 1 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-10 23:52:40 attempt 2 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-10 23:54:11 attempt 3 on archive.chain.opentensor.ai:443 failed: ReportRpcTimeout: report SDK request deadline exceeded
+2026-12-10 23:54:59 attempt 4 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-10 23:56:00 attempt 5 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-10 23:56:47 attempt 6 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-10 23:58:13 attempt 7 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-10 23:59:02 attempt 8 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-10 23:59:02 ERROR Traceback (most recent call last):
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 161, in <module>
+    sys.exit(commit(a.date, a.force_early) if a.cmd == "commit" else reveal() if a.cmd == "reveal" else status() or 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in commit
+    result = with_endpoints(config, lambda c: advance(c, path))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 37, in with_endpoints
+    try: return fn(c)
+                ^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in <lambda>
+    result = with_endpoints(config, lambda c: advance(c, path))
+                                              ^^^^^^^^^^^^^^^^
+noah.reports.backing.commitment_quota.QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+
+2026-12-11 00:03:03 input 2026-12-10.json: existing
+2026-12-11 00:03:33 attempt 1 on archive.chain.opentensor.ai:443 failed: ReportRpcTimeout: report SDK request deadline exceeded
+2026-12-11 00:04:20 attempt 2 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-11 00:05:08 attempt 3 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-11 00:05:55 attempt 4 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-11 00:06:43 attempt 5 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-11 00:07:30 attempt 6 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-11 00:08:27 attempt 7 on archive.chain.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-11 00:09:14 attempt 8 on entrypoint-finney.opentensor.ai:443 failed: QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+2026-12-11 00:09:14 ERROR Traceback (most recent call last):
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 161, in <module>
+    sys.exit(commit(a.date, a.force_early) if a.cmd == "commit" else reveal() if a.cmd == "reveal" else status() or 0)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in commit
+    result = with_endpoints(config, lambda c: advance(c, path))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 37, in with_endpoints
+    try: return fn(c)
+                ^^^^^
+  File "/home/user/Documents/sn82-forecast/miner/miner_run.py", line 112, in <lambda>
+    result = with_endpoints(config, lambda c: advance(c, path))
+                                              ^^^^^^^^^^^^^^^^
+noah.reports.backing.commitment_quota.QuotaRulesUnreviewed: commitment quota: unsupported finalized runtime
+
+2026-12-11 00:17:46 no reveal due today
+2026-12-11 22:31:52 waiting for the late forecast (head 9702001, late state at 9702139, fallback at 9702319)
+2026-12-11 22:35:58 waiting for the late forecast (head 9702022, late state at 9702139, fallback at 9702319)
+2026-12-11 22:40:05 waiting for the late forecast (head 9702043, late state at 9702139, fallback at 9702319)
+2026-12-11 22:44:12 waiting for the late forecast (head 9702063, late state at 9702139, fallback at 9702319)
+2026-12-11 22:48:18 waiting for the late forecast (head 9702084, late state at 9702139, fallback at 9702319)
+2026-12-11 22:52:25 waiting for the late forecast (head 9702104, late state at 9702139, fallback at 9702319)
+2026-12-11 22:56:31 waiting for the late forecast (head 9702125, late state at 9702139, fallback at 9702319)
+2026-12-11 23:00:39 input 2026-12-11.json: late forecast
+2026-12-11 23:01:17 {"action": "waiting", "sent": true, "phase": null, "commit": "finalized", "reveal": "not_submitted", "reason": "reveal_not_open", "round_id": "32fa8fd9129a0c2fcc1fb83141d32822e349a233d4eb7af8155f1bd236321f1e", "steps": [{"action": "commit", "sent": true, "phase": "commit"}, {"action": "waiting", "sent": false}], "missed_reveals": 0, "locator": null}
+2026-12-12 00:15:53 no reveal due today
+2026-12-12 22:33:37 waiting for the late forecast (head 9709210, late state at 9709335, fallback at 9709515)
+2026-12-12 22:37:43 waiting for the late forecast (head 9709231, late state at 9709335, fallback at 9709515)
+2026-12-12 22:41:49 waiting for the late forecast (head 9709251, late state at 9709335, fallback at 9709515)
+2026-12-12 22:45:56 waiting for the late forecast (head 9709272, late state at 9709335, fallback at 9709515)
+2026-12-12 22:50:02 waiting for the late forecast (head 9709292, late state at 9709335, fallback at 9709515)
+2026-12-12 22:54:09 waiting for the late forecast (head 9709313, late state at 9709335, fallback at 9709515)
+2026-12-12 22:58:16 waiting for the late forecast (head 9709334, late state at 9709335, fallback at 9709515)
+2026-12-12 23:02:23 input 2026-12-12.json: late forecast
+2026-12-12 23:03:06 {"action": "waiting", "sent": true, "phase": null, "commit": "finalized", "reveal": "not_submitted", "reason": "reveal_not_open", "round_id": "3c5300bec79343a3c27acfef750d54c485287f8c2590b6cf1de6902aea6dc5fb", "steps": [{"action": "commit", "sent": true, "phase": "commit"}, {"action": "waiting", "sent": false}], "missed_reveals": 0, "locator": null}
+2026-12-13 00:15:28 no reveal due today
+2026-12-13 22:33:01 waiting for the late forecast (head 9716403, late state at 9716535, fallback at 9716715)
+2026-12-13 22:37:07 waiting for the late forecast (head 9716424, late state at 9716535, fallback at 9716715)
+2026-12-13 22:41:14 waiting for the late forecast (head 9716444, late state at 9716535, fallback at 9716715)
+2026-12-13 22:45:20 waiting for the late forecast (head 9716465, late state at 9716535, fallback at 9716715)
+2026-12-13 22:49:27 waiting for the late forecast (head 9716486, late state at 9716535, fallback at 9716715)
+2026-12-13 22:53:33 waiting for the late forecast (head 9716506, late state at 9716535, fallback at 9716715)
+2026-12-13 22:57:40 waiting for the late forecast (head 9716527, late state at 9716535, fallback at 9716715)
+2026-12-13 23:01:47 input 2026-12-13.json: late forecast
+2026-12-13 23:02:30 {"action": "waiting", "sent": true, "phase": null, "commit": "finalized", "reveal": "not_submitted", "reason": "reveal_not_open", "round_id": "c61dbd0f8d5b3fba1718c0751b6313a740ce51048543c4b2f252ec789f651ffd", "steps": [{"action": "commit", "sent": true, "phase": "commit"}, {"action": "waiting", "sent": false}], "missed_reveals": 0, "locator": null}
+2026-12-14 00:17:42 {"action": "waiting", "sent": true, "phase": null, "commit": "finalized", "reveal": "not_submitted", "reason": "reveal_not_open", "steps": [{"action": "reveal", "sent": true, "phase": "reveal"}, {"action": "waiting", "sent": false}], "missed_reveals": 0}
+2026-12-14 22:30:59 waiting for the late forecast (head 9723592, late state at 9723731, fallback at 9723911)
+2026-12-14 22:35:06 waiting for the late forecast (head 9723613, late state at 9723731, fallback at 9723911)
+2026-12-14 22:39:12 waiting for the late forecast (head 9723633, late state at 9723731, fallback at 9723911)
+2026-12-14 22:43:19 waiting for the late forecast (head 9723654, late state at 9723731, fallback at 9723911)
+2026-12-14 22:47:25 waiting for the late forecast (head 9723674, late state at 9723731, fallback at 9723911)
+2026-12-14 22:51:31 waiting for the late forecast (head 9723695, late state at 9723731, fallback at 9723911)
+2026-12-14 22:55:38 waiting for the late forecast (head 9723715, late state at 9723731, fallback at 9723911)
+2026-12-14 22:59:45 input 2026-12-14.json: late forecast
+2026-12-14 23:00:28 {"action": "waiting", "sent": true, "phase": null, "commit": "finalized", "reveal": "not_submitted", "reason": "reveal_not_open", "round_id": "72bf74a1e83959c3ffde3b3b9b38ea7fa51523b3c8c7643b42a5bb39c0391c5c", "steps": [{"action": "commit", "sent": true, "phase": "commit"}, {"action": "waiting", "sent": false}], "missed_reveals": 0, "locator": null}
+2026-12-15 00:19:55 no reveal due today

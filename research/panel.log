@@ -1,0 +1,5 @@
+offset 0 rounds 246
+/home/user/Documents/sn82-forecast/src/models2.py:10: RuntimeWarning: Mean of empty slice
+  lows = np.array([np.nanmean(mat[k:k + 20], axis=0) for k in range(0, max(len(mat) - 19, 1), 5)])
+offset 180 rounds 127
+(48063, 36) 373

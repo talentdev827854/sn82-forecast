@@ -1,0 +1,21 @@
+{
+  "ark_coldkey": "64257dfaf373a54793ed9f72be4df3e74044322c653fad72448252c5f5f52ec9",
+  "ark_validator_hotkey": "3834f4b40a94db99f4253d51aa453b5989315cbb6ac68fbb8ce2ace7461e481d",
+  "block_hash": "468ea5c8fdb15c0524365782f7367ba65ed5b4cf85e4d590e52f88fd15056755",
+  "block_number": 9673699,
+  "block_timestamp_ms": 1796688600000,
+  "calculation_version": "76f629a3933967170229a732c4b02740be22e5eb",
+  "commit_close_ms": 1796696160000,
+  "commit_open_ms": 1796688960000,
+  "commitment_format": "context-v1",
+  "eligibility_policy_version": "registered-at-b-accurate-report-v1",
+  "genesis_hash": "2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03",
+  "mining_netuid": 82,
+  "release_prefix": "f7564af80cdcc5eaba88181f8fa7d5ab",
+  "reported_netuid": 113,
+  "reveal_close_ms": 1796703360000,
+  "reveal_open_ms": 1796696160000,
+  "round_date": "2026-12-08",
+  "schema": "noah.backing.round.v1",
+  "scoring_release": "471767a5c8e062e05f266ef51cf4f957dfeeef78"
+}

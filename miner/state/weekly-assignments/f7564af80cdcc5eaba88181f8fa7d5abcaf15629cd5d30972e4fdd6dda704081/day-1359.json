@@ -1,0 +1,264 @@
+{
+  "boundary_proof": {
+    "readers": [
+      {
+        "finalized": {
+          "block_hash": "d817242a228b2eaa062ef10ffc865c8937e62410f2bcdcc5898ef8c3d93a54e7",
+          "block_number": 9673712,
+          "timestamp_ms": 1796688756000
+        },
+        "predecessor": {
+          "block_hash": "af04d80ada31c620f73ff56c19959266714a7965c6c728e28251fa4fa2cf72c2",
+          "block_number": 9673698,
+          "timestamp_ms": 1796688588000
+        },
+        "receipts": [
+          {
+            "method": "chain_getBlockHash",
+            "params": [
+              0
+            ],
+            "result": "0x2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03"
+          },
+          {
+            "method": "chain_getFinalizedHead",
+            "params": [],
+            "result": "0xd817242a228b2eaa062ef10ffc865c8937e62410f2bcdcc5898ef8c3d93a54e7"
+          },
+          {
+            "method": "chain_getHeader",
+            "params": [
+              "0xd817242a228b2eaa062ef10ffc865c8937e62410f2bcdcc5898ef8c3d93a54e7"
+            ],
+            "result": {
+              "digest": {
+                "logs": [
+                  "0x0661757261209f9bec0800000000",
+                  "0x0466726f6e8801715724faf841ee4833ffd7a3b7e2c2c76df20f801faef1f0bd3d7fda199c544200",
+                  "0x056175726101015077c823ebc6256b86ad4b3cbf14aa53405e17c90b2d352b9012a250f358b91b7dc0c68064d95262a90c85f46b7f6779282d7c0f6b5b7301661859b98f40838a"
+                ]
+              },
+              "extrinsicsRoot": "0x70ef8129c6ee5ea169988407264ad6ded01e5a18f9ca11c44426545c8c4bea34",
+              "number": "0x939bf0",
+              "parentHash": "0x6ca2685513b7c7dd3201deba8b6d319a169b773e39af0decd128473c361f3c49",
+              "stateRoot": "0xcc2a0b9905f4617623156891b38a1ab3e2b0b327e85dc15f751ff38e5df44ba1"
+            }
+          },
+          {
+            "method": "chain_getBlockHash",
+            "params": [
+              9673712
+            ],
+            "result": "0xd817242a228b2eaa062ef10ffc865c8937e62410f2bcdcc5898ef8c3d93a54e7"
+          },
+          {
+            "method": "state_getStorage",
+            "params": [
+              "0xf0c365c3cf59d671eb72da0e7a4113c49f1f0515f462cdcf84e0f1d6045dfcbb",
+              "0xd817242a228b2eaa062ef10ffc865c8937e62410f2bcdcc5898ef8c3d93a54e7"
+            ],
+            "result": "0x20bdfe52a2010000"
+          },
+          {
+            "method": "chain_getBlockHash",
+            "params": [
+              9673711
+            ],
+            "result": "0x6ca2685513b7c7dd3201deba8b6d319a169b773e39af0decd128473c361f3c49"
+          },
+          {
+            "method": "state_getStorage",
+            "params": [
+              "0xf0c365c3cf59d671eb72da0e7a4113c49f1f0515f462cdcf84e0f1d6045dfcbb",
+              "0x6ca2685513b7c7dd3201deba8b6d319a169b773e39af0decd128473c361f3c49"
+            ],
+            "result": "0x408efe52a2010000"
+          },
+          {
+            "method": "chain_getBlockHash",
+            "params": [
+              9673710
+            ],
+            "result": "0x23b642fd96c0bfcb7c9643a71b168102c5ccf7a3ab88d4c176cd9f6820066ad8"
+          },
+          {
+            "method": "state_getStorage",
+            "params": [
+              "0xf0c365c3cf59d671eb72da0e7a4113c49f1f0515f462cdcf84e0f1d6045dfcbb",
+              "0x23b642fd96c0bfcb7c9643a71b168102c5ccf7a3ab88d4c176cd9f6820066ad8"
+            ],
+            "result": "0x605ffe52a2010000"
+          },
+          {
+            "method": "chain_getBlockHash",
+            "params": [
+              9673708
+            ],
+            "result": "0xbe2ba845f13fea8314a124ebcd93e498b00ff97ae0082b77f8938624c8e13e31"
+          },
+          {
+            "method": "state_getStorage",
+            "params": [
+              "0xf0c365c3cf59d671eb72da0e7a4113c49f1f0515f462cdcf84e0f1d6045dfcbb",
+              "0xbe2ba845f13fea8314a124ebcd93e498b00ff97ae0082b77f8938624c8e13e31"
+            ],
+            "result": "0xa001fe52a2010000"
+          },
+          {
+            "method": "chain_getBlockHash",
+            "params": [
+              9673704
+            ],
+            "result": "0xe9770ded7898c830beea8b9611081fd1dcf753c9b94e42ee9915153b1d257499"
+          },
+          {
+            "method": "state_getStorage",
+            "params": [
+              "0xf0c365c3cf59d671eb72da0e7a4113c49f1f0515f462cdcf84e0f1d6045dfcbb",
+              "0xe9770ded7898c830beea8b9611081fd1dcf753c9b94e42ee9915153b1d257499"
+            ],
+            "result": "0x2046fd52a2010000"
+          },
+          {
+            "method": "chain_getBlockHash",
+            "params": [
+              9673696
+            ],
+            "result": "0x25258130cc6b96e741c669aa5e381ec67cb8d5e46e6fb36f713201ac0ab46413"
+          },
+          {
+            "method": "state_getStorage",
+            "params": [
+              "0xf0c365c3cf59d671eb72da0e7a4113c49f1f0515f462cdcf84e0f1d6045dfcbb",
+              "0x25258130cc6b96e741c669aa5e381ec67cb8d5e46e6fb36f713201ac0ab46413"
+            ],
+            "result": "0x20cffb52a2010000"
+          },
+          {
+            "method": "chain_getBlockHash",
+            "params": [
+              9673700
+            ],
+            "result": "0x1cf645dae67d589ef96e96004bb0927cd90f0815a065dd7bb87ac5b8f9954d50"
+          },
+          {
+            "method": "state_getStorage",
+            "params": [
+              "0xf0c365c3cf59d671eb72da0e7a4113c49f1f0515f462cdcf84e0f1d6045dfcbb",
+              "0x1cf645dae67d589ef96e96004bb0927cd90f0815a065dd7bb87ac5b8f9954d50"
+            ],
+            "result": "0xa08afc52a2010000"
+          },
+          {
+            "method": "chain_getBlockHash",
+            "params": [
+              9673698
+            ],
+            "result": "0xaf04d80ada31c620f73ff56c19959266714a7965c6c728e28251fa4fa2cf72c2"
+          },
+          {
+            "method": "state_getStorage",
+            "params": [
+              "0xf0c365c3cf59d671eb72da0e7a4113c49f1f0515f462cdcf84e0f1d6045dfcbb",
+              "0xaf04d80ada31c620f73ff56c19959266714a7965c6c728e28251fa4fa2cf72c2"
+            ],
+            "result": "0xe02cfc52a2010000"
+          },
+          {
+            "method": "chain_getBlockHash",
+            "params": [
+              9673699
+            ],
+            "result": "0x468ea5c8fdb15c0524365782f7367ba65ed5b4cf85e4d590e52f88fd15056755"
+          },
+          {
+            "method": "state_getStorage",
+            "params": [
+              "0xf0c365c3cf59d671eb72da0e7a4113c49f1f0515f462cdcf84e0f1d6045dfcbb",
+              "0x468ea5c8fdb15c0524365782f7367ba65ed5b4cf85e4d590e52f88fd15056755"
+            ],
+            "result": "0xc05bfc52a2010000"
+          },
+          {
+            "method": "chain_getHeader",
+            "params": [
+              "0x468ea5c8fdb15c0524365782f7367ba65ed5b4cf85e4d590e52f88fd15056755"
+            ],
+            "result": {
+              "digest": {
+                "logs": [
+                  "0x066175726120929bec0800000000",
+                  "0x0466726f6e880137d375aa9cd61a04120f4cf0839013d8218e78b48eb345868d03b33024e0800600",
+                  "0x056175726101012489a429b14e27ff44dfdd076924c2f5fa1fcff1e765e73642f71a9c17a2b216a37b5264597a9d227bb839c17edb8349cdda1e7f7318126eb3a9ab8820759c8d"
+                ]
+              },
+              "extrinsicsRoot": "0x20c87926b8bc786fdbaef46f1ab16f70e68f55872f8176891eeee5565a9a1514",
+              "number": "0x939be3",
+              "parentHash": "0xaf04d80ada31c620f73ff56c19959266714a7965c6c728e28251fa4fa2cf72c2",
+              "stateRoot": "0x08fb116d35d644b991e2021c36a612cf538c8cc5e83a3e615df9604ecfd2b3b3"
+            }
+          }
+        ],
+        "snapshot": {
+          "block_hash": "468ea5c8fdb15c0524365782f7367ba65ed5b4cf85e4d590e52f88fd15056755",
+          "block_number": 9673699,
+          "timestamp_ms": 1796688600000
+        }
+      }
+    ],
+    "schema": "noah.report-schedule-boundary/2",
+    "target_ms": 1796688600000
+  },
+  "policy": {
+    "effective_day": 1341,
+    "eligibility_policy_version": "registered-at-b-accurate-report-v1",
+    "genesis_hash": "2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03",
+    "mining_netuid": 82,
+    "required_rounds": [
+      {
+        "ark_coldkey": "64257dfaf373a54793ed9f72be4df3e74044322c653fad72448252c5f5f52ec9",
+        "ark_validator_hotkey": "3834f4b40a94db99f4253d51aa453b5989315cbb6ac68fbb8ce2ace7461e481d",
+        "block_hash": "468ea5c8fdb15c0524365782f7367ba65ed5b4cf85e4d590e52f88fd15056755",
+        "block_number": 9673699,
+        "block_timestamp_ms": 1796688600000,
+        "calculation_version": "76f629a3933967170229a732c4b02740be22e5eb",
+        "commit_close_ms": 1796696160000,
+        "commit_open_ms": 1796688960000,
+        "commitment_format": "context-v1",
+        "eligibility_policy_version": "registered-at-b-accurate-report-v1",
+        "genesis_hash": "2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03",
+        "mining_netuid": 82,
+        "release_prefix": "f7564af80cdcc5eaba88181f8fa7d5ab",
+        "reported_netuid": 113,
+        "reveal_close_ms": 1796703360000,
+        "reveal_open_ms": 1796696160000,
+        "round_date": "2026-12-08",
+        "schema": "noah.backing.round.v1",
+        "scoring_release": "471767a5c8e062e05f266ef51cf4f957dfeeef78"
+      }
+    ],
+    "schema": "noah.report-policy/1"
+  },
+  "round": {
+    "ark_coldkey": "64257dfaf373a54793ed9f72be4df3e74044322c653fad72448252c5f5f52ec9",
+    "ark_validator_hotkey": "3834f4b40a94db99f4253d51aa453b5989315cbb6ac68fbb8ce2ace7461e481d",
+    "block_hash": "468ea5c8fdb15c0524365782f7367ba65ed5b4cf85e4d590e52f88fd15056755",
+    "block_number": 9673699,
+    "block_timestamp_ms": 1796688600000,
+    "calculation_version": "76f629a3933967170229a732c4b02740be22e5eb",
+    "commit_close_ms": 1796696160000,
+    "commit_open_ms": 1796688960000,
+    "commitment_format": "context-v1",
+    "eligibility_policy_version": "registered-at-b-accurate-report-v1",
+    "genesis_hash": "2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03",
+    "mining_netuid": 82,
+    "release_prefix": "f7564af80cdcc5eaba88181f8fa7d5ab",
+    "reported_netuid": 113,
+    "reveal_close_ms": 1796703360000,
+    "reveal_open_ms": 1796696160000,
+    "round_date": "2026-12-08",
+    "schema": "noah.backing.round.v1",
+    "scoring_release": "471767a5c8e062e05f266ef51cf4f957dfeeef78"
+  },
+  "schedule_sha256": "f7564af80cdcc5eaba88181f8fa7d5abcaf15629cd5d30972e4fdd6dda704081"
+}

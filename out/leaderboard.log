@@ -1,0 +1,124 @@
+== forecast leaderboard 2026-12-07 19:27 UTC  (edge = hurdle error - own error, nats; None = committed, no valid reveal)
+  round 2026-12-05: 3 miners committed, mine NO, not resolved yet
+  round 2026-12-06: 13 miners committed, mine NO, not resolved yet
+  round 2026-12-07: 5 miners committed, mine yes, not resolved yet
+  no resolved rounds with reveals yet
+== forecast leaderboard 2026-12-08 04:40 UTC  (edge = hurdle error - own error, nats; None = committed, no valid reveal)
+  round 2026-12-05: 3 miners committed, mine NO, not resolved yet
+  round 2026-12-06: 13 miners committed, mine NO, not resolved yet
+  round 2026-12-07: 15 miners committed, mine yes, not resolved yet
+  round 2026-12-08: 3 miners committed, mine NO, not resolved yet
+  no resolved rounds with reveals yet
+== forecast leaderboard 2026-12-09 04:37 UTC  (edge = hurdle error - own error, nats; None = committed, no valid reveal)
+  round 2026-12-05: 3 miners committed, mine NO, not resolved yet
+  round 2026-12-06: 13 miners committed, mine NO, not resolved yet
+  round 2026-12-07: 15 miners committed, mine yes, not resolved yet
+  round 2026-12-08: 15 miners committed, mine NO, not resolved yet
+  round 2026-12-09: 4 miners committed, mine NO, not resolved yet
+  no resolved rounds with reveals yet
+2026-12-10: round document unavailable (HTTPError)
+== forecast leaderboard 2026-12-10 04:36 UTC  (edge = hurdle error - own error, nats; None = committed, no valid reveal)
+  round 2026-12-05: 3 miners committed, mine NO, not resolved yet
+  round 2026-12-06: 13 miners committed, mine NO, not resolved yet
+  round 2026-12-07: 15 miners committed, mine yes, not resolved yet
+  round 2026-12-08: 15 miners committed, mine NO, not resolved yet
+  round 2026-12-09: 15 miners committed, mine NO, not resolved yet
+  no resolved rounds with reveals yet
+== forecast leaderboard 2026-12-11 04:39 UTC  (edge = hurdle error - own error, nats; None = committed, no valid reveal)
+  round 2026-12-05: 3 miners committed, mine NO, not resolved yet
+  round 2026-12-06: 13 miners committed, mine NO, not resolved yet
+  round 2026-12-07: 15 miners committed, mine yes, not resolved yet
+  round 2026-12-08: 15 miners committed, mine NO, not resolved yet
+  round 2026-12-09: 15 miners committed, mine NO, not resolved yet
+  round 2026-12-10: 14 miners committed, mine NO, not resolved yet
+  round 2026-12-11: 0 miners committed, mine NO, not resolved yet
+  no resolved rounds with reveals yet
+== forecast leaderboard 2026-12-12 04:38 UTC  (edge = hurdle error - own error, nats; None = committed, no valid reveal)
+  round 2026-12-05: 3 miners committed, mine NO, resolved, hurdle 0.2944, my early model +0.1414, my late19 model +0.1859
+  round 2026-12-06: 13 miners committed, mine NO, not resolved yet
+  round 2026-12-07: 15 miners committed, mine yes, not resolved yet
+  round 2026-12-08: 15 miners committed, mine NO, not resolved yet
+  round 2026-12-09: 15 miners committed, mine NO, not resolved yet
+  round 2026-12-10: 14 miners committed, mine NO, not resolved yet
+  round 2026-12-11: 18 miners committed, mine yes, not resolved yet
+  round 2026-12-12: 3 miners committed, mine NO, not resolved yet
+  86d2f01a76        rounds 1 mean edge -inf  12-05:none
+  5a4eedf17a        rounds 1 mean edge -inf  12-05:none
+  24bd8ad3c0        rounds 1 mean edge -inf  12-05:none
+== forecast leaderboard 2026-12-13 04:23 UTC  (edge = hurdle error - own error, nats; None = committed, no valid reveal)
+  round 2026-12-05: 3 miners committed, mine NO, resolved, hurdle 0.2944, my early model +0.1414, my late19 model +0.1859
+  round 2026-12-06: 13 miners committed, mine NO, resolved, hurdle 0.2583, my early model +0.1190, my late19 model +0.1026
+  round 2026-12-07: 15 miners committed, mine yes, not resolved yet
+  round 2026-12-08: 15 miners committed, mine NO, not resolved yet
+  round 2026-12-09: 15 miners committed, mine NO, not resolved yet
+  round 2026-12-10: 14 miners committed, mine NO, not resolved yet
+  round 2026-12-11: 18 miners committed, mine yes, not resolved yet
+  round 2026-12-12: 18 miners committed, mine yes, not resolved yet
+  round 2026-12-13: 3 miners committed, mine NO, not resolved yet
+  86d2f01a76        rounds 2 mean edge -0.0049  12-05:-0.005 12-06:none
+  24bd8ad3c0        rounds 2 mean edge -0.0049  12-05:-0.005 12-06:none
+  5a4eedf17a        rounds 2 mean edge -0.0173  12-05:-0.017 12-06:none
+  e6a8b203f1        rounds 1 mean edge -0.0905  12-06:-0.091
+  bee1eeb436        rounds 1 mean edge -0.0905  12-06:-0.091
+  525f38a7b2        rounds 1 mean edge -0.0905  12-06:-0.091
+  1a2eba9280        rounds 1 mean edge -0.0905  12-06:-0.091
+  d07838928b        rounds 1 mean edge -inf  12-06:none
+  a4a7faddcb        rounds 1 mean edge -inf  12-06:none
+  7e663f66f2        rounds 1 mean edge -inf  12-06:none
+  5e6b48f61e        rounds 1 mean edge -inf  12-06:none
+  48e4202408        rounds 1 mean edge -inf  12-06:none
+  067cb23030        rounds 1 mean edge -inf  12-06:none
+== forecast leaderboard 2026-12-14 04:39 UTC  (edge = hurdle error - own error, nats; None = committed, no valid reveal)
+  round 2026-12-05: 3 miners committed, mine NO, resolved, hurdle 0.2944, my early model +0.1414, my late19 model +0.1859
+  round 2026-12-06: 13 miners committed, mine NO, resolved, hurdle 0.2583, my early model +0.1190, my late19 model +0.1026
+  round 2026-12-07: 15 miners committed, mine yes, resolved, hurdle 0.3216, my early model +0.1493, my late19 model +0.0487
+  round 2026-12-08: 15 miners committed, mine NO, not resolved yet
+  round 2026-12-09: 15 miners committed, mine NO, not resolved yet
+  round 2026-12-10: 14 miners committed, mine NO, not resolved yet
+  round 2026-12-11: 18 miners committed, mine yes, not resolved yet
+  round 2026-12-12: 18 miners committed, mine yes, not resolved yet
+  round 2026-12-13: 18 miners committed, mine yes, not resolved yet
+  round 2026-12-14: 3 miners committed, mine NO, not resolved yet
+  bac861f5c2 (mine) rounds 1 mean edge +0.1493  12-07:+0.149
+  24bd8ad3c0        rounds 3 mean edge -0.0048  12-05:-0.005 12-06:-0.005 12-07:none
+  b2a0c529ea        rounds 1 mean edge -0.0062  12-07:-0.006
+  86d2f01a76        rounds 3 mean edge -0.0074  12-05:-0.005 12-06:-0.010 12-07:none
+  5a4eedf17a        rounds 3 mean edge -0.0108  12-05:-0.017 12-06:-0.004 12-07:none
+  bee1eeb436        rounds 2 mean edge -0.0239  12-06:-0.091 12-07:+0.043
+  d07838928b        rounds 2 mean edge -0.0377  12-06:-0.038 12-07:none
+  a4a7faddcb        rounds 2 mean edge -0.0377  12-06:-0.038 12-07:none
+  e6a8b203f1        rounds 2 mean edge -0.0403  12-06:-0.091 12-07:+0.010
+  1a2eba9280        rounds 2 mean edge -0.0403  12-06:-0.091 12-07:+0.010
+  48e4202408        rounds 2 mean edge -0.0451  12-06:-0.045 12-07:none
+  5e6b48f61e        rounds 2 mean edge -0.0485  12-06:-0.049 12-07:none
+  525f38a7b2        rounds 2 mean edge -0.0602  12-06:-0.091 12-07:-0.030
+  067cb23030        rounds 2 mean edge -0.0611  12-06:-0.061 12-07:none
+  7e663f66f2        rounds 2 mean edge -0.0763  12-06:-0.076 12-07:none
+== forecast leaderboard 2026-12-15 04:37 UTC  (edge = hurdle error - own error, nats; None = committed, no valid reveal)
+  round 2026-12-05: 3 miners committed, mine NO, resolved, hurdle 0.2944, my early model +0.1414, my late19 model +0.1859
+  round 2026-12-06: 13 miners committed, mine NO, resolved, hurdle 0.2583, my early model +0.1190, my late19 model +0.1026
+  round 2026-12-07: 15 miners committed, mine yes, resolved, hurdle 0.3216, my early model +0.1493, my late19 model +0.0487
+  round 2026-12-08: 15 miners committed, mine NO, resolved, hurdle 0.4315, my early model +0.1008, my late19 model +0.1422
+  round 2026-12-09: 15 miners committed, mine NO, not resolved yet
+  round 2026-12-10: 14 miners committed, mine NO, not resolved yet
+  round 2026-12-11: 18 miners committed, mine yes, not resolved yet
+  round 2026-12-12: 18 miners committed, mine yes, not resolved yet
+  round 2026-12-13: 18 miners committed, mine yes, not resolved yet
+  round 2026-12-14: 18 miners committed, mine yes, not resolved yet
+  round 2026-12-15: 3 miners committed, mine NO, not resolved yet
+  bac861f5c2 (mine) rounds 1 mean edge +0.1493  12-07:+0.149
+  b2a0c529ea        rounds 2 mean edge +0.0599  12-07:-0.006 12-08:+0.126
+  bee1eeb436        rounds 3 mean edge -0.0104  12-06:-0.091 12-07:+0.043 12-08:+0.017
+  24bd8ad3c0        rounds 4 mean edge -0.0132  12-05:-0.005 12-06:-0.005 12-07:-0.030 12-08:none
+  86d2f01a76        rounds 4 mean edge -0.0149  12-05:-0.005 12-06:-0.010 12-07:-0.030 12-08:none
+  5a4eedf17a        rounds 4 mean edge -0.0172  12-05:-0.017 12-06:-0.004 12-07:-0.030 12-08:none
+  d07838928b        rounds 3 mean edge -0.0206  12-06:-0.038 12-07:-0.004 12-08:none
+  a4a7faddcb        rounds 3 mean edge -0.0206  12-06:-0.038 12-07:-0.004 12-08:none
+  e6a8b203f1        rounds 3 mean edge -0.0279  12-06:-0.091 12-07:+0.010 12-08:-0.003
+  1a2eba9280        rounds 3 mean edge -0.0279  12-06:-0.091 12-07:+0.010 12-08:-0.003
+  5e6b48f61e        rounds 3 mean edge -0.0280  12-06:-0.049 12-07:-0.008 12-08:none
+  525f38a7b2        rounds 3 mean edge -0.0344  12-06:-0.091 12-07:-0.030 12-08:+0.017
+  48e4202408        rounds 3 mean edge -0.0482  12-06:-0.045 12-07:-0.051 12-08:none
+  067cb23030        rounds 3 mean edge -0.0585  12-06:-0.061 12-07:-0.056 12-08:none
+  7e663f66f2        rounds 3 mean edge -0.0771  12-06:-0.076 12-07:-0.078 12-08:none
+  b8249f26ff        rounds 1 mean edge -inf  12-08:none
